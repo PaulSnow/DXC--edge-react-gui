@@ -14,6 +14,7 @@ import {
   makePluginIo as makeAccountbasedIo,
   pluginUri as accountbasedUri
 } from 'edge-currency-accountbased/rn'
+import { makeHushIo } from 'edge-currency-accountbased/rn-hush'
 import { makePiratechainIo } from 'edge-currency-accountbased/rn-piratechain'
 import { makeZanoIo } from 'edge-currency-accountbased/rn-zano'
 import { makeZcashIo } from 'edge-currency-accountbased/rn-zcash'
@@ -78,6 +79,7 @@ const nativeIo: EdgeNativeIo = detectBundler.isReactNative
         }
       }),
       'edge-currency-monero': makeMoneroIo(),
+      hush: makeHushIo(),
       piratechain: makePiratechainIo(),
       zano: makeZanoIo(),
       zcash: makeZcashIo()

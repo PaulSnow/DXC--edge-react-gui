@@ -57,6 +57,7 @@ export const currencyPlugins: EdgeCorePluginsInit = {
   wax: true,
   zano: true,
   zcash: true,
+  hush: true,
   zksync: ENV.ZKSYNC_INIT,
   // edge-currency-bitcoin:
   bitcoin: ENV.BITCOIN_INIT,
